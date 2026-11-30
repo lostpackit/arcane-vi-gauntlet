@@ -18,7 +18,7 @@ The right gauntlet was built and worn at the comic con and did well (owner, 2026
 | R5 | **All parts numbered** for assembly | Every printed part carries its ID | Embossed/debossed ID on a hidden face of every part (shells, finger pieces, inserts) | #26 |
 | R6 | String **sticks a little** in the slots, depending on the string | String paths take a **glued-in PTFE tube** | Widen string bores/slots to the tube's outer diameter + clearance (current bores 3.3–3.85 mm; 4 × 2 mm PTFE needs about 4.3 mm); confirm the tube size the owner has | #27 |
 | R7 | Thumb (photo 01) | **Owner 11-30: the thumb had the same issues as the other fingers, nothing extra.** R1–R6 apply to the thumb too | — | #14 |
-| R8 | **Rubber bands too weak** (owner 11-30) | **Stronger bands; black preferred.** Owner will share the Amazon listings | Band size/strength sets the load for R1 posts and R2 carrier; pick the band first, then size the posts | #28 |
+| R8 | **Rubber bands too weak** (owner 11-30) | **Stronger bands; black preferred.** Owner will share the Amazon listings | Band size/strength sets the load for R1 posts and R2 carrier; pick the band first, then size the posts. Options (Main, 11-30, untested): black NBR O-ring assortment; thicker black bands; orthodontic elastics. Test 2–3 strengths on one finger (return vs effort to curl). **Store with fingers straight** so bands aren't stretched overnight | #28 |
 
 ## Open questions for the owner
 1. R1: a close photo of one broken post (where it snapped) and the band size used.
