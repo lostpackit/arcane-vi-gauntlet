@@ -11,19 +11,20 @@ The right gauntlet was built and worn at the comic con and did well (owner, 2026
 
 | # | Owner finding (evidence) | Requirement | Direction to evaluate (not decided) | Issue |
 |---|---|---|---|---|
-| R1 | **Rubber-band posts at the knuckles popped off** overnight from the stress of the bands with the fingers bent (photo 05, 3 of 4 circled; photo 03) | Band anchors that survive the bands under constant load | Metal anchor through a drilled hole (2 mm steel pin, or the owner's M2 × 8 screws) instead of a printed post; or a thicker post with a fillet, printed so the layers run along the post. Interim repair of the current parts possible the same way | #22 |
+| R1 | **Rubber-band posts at the knuckles popped off** overnight from the stress of the bands with the fingers bent (photo 05, 3 of 4 circled; photo 03) | **Posts reinforced in the design** (owner 11-30), sized for the **stronger bands of R8** under constant load | Metal anchor through a drilled hole (2 mm steel pin, or the owner's M2 × 8 screws) instead of a printed post; or a thicker post with a fillet, printed so the layers run along the post. Interim repair of the current parts possible the same way | #22 |
 | R2 | **No clearance under the knuckle** to replace a band on the fingers closest to the fist (photo 04); owner wants **snap-in band replacement** (photo 02) | A band can be swapped without taking the finger or knuckle apart | Removable band carrier/clip that snaps in and out, or anchors moved to where a hook tool can reach | #23 |
-| R3 | **Super glue did not hold the finger covers** | Finger covers **and the top knuckle caps** snap-fit in place, removable for adjustment and repair | Snap clips/latches between shell pieces (Base_A/B, Middle_A/B, Tip, Detail) and the finger body tabs; knuckle caps the same | #24 |
-| R4 | Fingers should be **snap-fit into the finger slots** | Fingers latch into the knuckle slots and can be released | Latch on the slot `Piece` with a release tab, instead of the 0.15 mm press fit | #25 |
+| R3 | **Super glue did not hold the finger covers** | Finger covers **and the top knuckle caps** snap-fit in place, removable for adjustment and **string repair**; **tight enough not to come off at a con or while the fingers move** (owner 11-30) | Snap clips/latches between shell pieces (Base_A/B, Middle_A/B, Tip, Detail) and the finger body tabs; knuckle caps the same | #24 |
+| R4 | Fingers should be **snap-fit into the finger slots** | Fingers latch into the knuckle slots and **can be swapped at a con if one breaks** (they get knocked around); secure in use, releasable by hand | Latch on the slot `Piece` with a release tab, instead of the 0.15 mm press fit | #25 |
 | R5 | **All parts numbered** for assembly | Every printed part carries its ID | Embossed/debossed ID on a hidden face of every part (shells, finger pieces, inserts) | #26 |
 | R6 | String **sticks a little** in the slots, depending on the string | String paths take a **glued-in PTFE tube** | Widen string bores/slots to the tube's outer diameter + clearance (current bores 3.3–3.85 mm; 4 × 2 mm PTFE needs about 4.3 mm); confirm the tube size the owner has | #27 |
-| R7 | Thumb: "connect somehow" (photo 01, thumb disc and the lower post circled) | A solid, defined thumb connection | Needs the owner's description of what was wrong at the event; relates to V5.5 thumb fix and #14 | #14 |
+| R7 | Thumb (photo 01) | **Owner 11-30: the thumb had the same issues as the other fingers, nothing extra.** R1–R6 apply to the thumb too | — | #14 |
+| R8 | **Rubber bands too weak** (owner 11-30) | **Stronger bands; black preferred.** Owner will share the Amazon listings | Band size/strength sets the load for R1 posts and R2 carrier; pick the band first, then size the posts | #28 |
 
 ## Open questions for the owner
 1. R1: a close photo of one broken post (where it snapped) and the band size used.
 2. R3/R4/R2: snaps only, or are small screws (M2, owner has them) or magnets acceptable where snaps are weak?
 3. R6: which PTFE tube (outer / inner diameter) do you have or want?
-4. R7: what happened with the thumb at the event, and what should it do (fixed or moving)?
+4. R8: the band listings (send title or screenshot: amzn.eu short links can't be opened from Claude's side).
 5. Retrofit the parts you have where possible, or reprint as V6? Is the left gauntlet still wanted (with V6 fingers)? Any next event or date?
 
 ## Sequence (proposal)

@@ -28,7 +28,7 @@ tags:
 
 ## Current state (2026-11-30, Main)
 - **Comic con done: the right gauntlet was built and worn and did well** (owner, 2026-11-30). The left arm was skipped on 11-27 (Decision Log); its shells are partly printed (see Print queue).
-- **Now: V6 improvements** from the owner's post-event findings: [V6_Improvements_Start_Here](notes/V6_Improvements_Start_Here.md) (R1 band posts broke, R2 band replacement access, R3 snap-fit covers + knuckle caps, R4 fingers snap into slots, R5 part numbers, R6 PTFE-ready string paths, R7 thumb connection). Issues #22–#27, #14. Photos: `notes/assets/post_con_2026-11-30/`. Design work belongs to **Mechanics**; nothing designed yet; owner questions listed in the backlog note.
+- **Now: V6 improvements** from the owner's post-event findings: [V6_Improvements_Start_Here](notes/V6_Improvements_Start_Here.md) (R1 band posts broke, R2 band replacement access, R3 snap-fit covers + knuckle caps, R4 fingers snap into slots, R5 part numbers, R6 PTFE-ready string paths, R7 thumb = same issues as fingers, R8 stronger black bands). Issues #22–#28, #14. Photos: `notes/assets/post_con_2026-11-30/`. Design work belongs to **Mechanics**; nothing designed yet; owner questions listed in the backlog note.
 - Earlier detail (deadline build, electronics, finishing) is in the archived entries and the topic Start Here notes; V4 stays NO-GO.
 
 ## Open work queue (GitHub issues)
@@ -51,6 +51,10 @@ tags:
 - Whether to flatten the lens undersides (cosmetic; they print fine as is).
 
 ## Latest actions (newest first; one short entry each)
+### 2026-11-30 20:15 CET, Claude (Main)
+- Owner V6 clarifications recorded (Decision Log, V6 note, issues): R7 thumb = same as fingers; R1 reinforce posts; R3 tight snap covers for string repair; R4 swap at a con; new R8 stronger black bands (#28).
+- Sync: PUSHED (see git log).
+
 ### 2026-11-30 20:15 CET, Claude (Main)
 - Owner: gauntlets worn at the comic con, did well; post-event findings recorded (Test Log, Decision Log), photos added, V6 backlog note + issues #22–#27 (and #14 comment). Next: owner answers, then Mechanics designs R1+R2 first.
 - Sync: PUSHED (see git log).
