@@ -2,8 +2,8 @@
 type: agent-handoff
 project: arcane-vi-gauntlet
 status: active
-updated_date: 2026-11-27
-last_agent: Claude (Finishing conversation)
+updated_date: 2026-11-30
+last_agent: Claude (Main)
 sync_state: pushed
 tags:
   - handoff
@@ -20,6 +20,8 @@ tags:
 | Working on | Read |
 |---|---|
 | Anything | [Project Hub](notes/00_Project_Hub.md), then this file; **who owns what: [Conversation starters](notes/Conversation_Starters.md)** |
+| **Current phase: V6 improvements** | **[V6_Improvements_Start_Here](notes/V6_Improvements_Start_Here.md)** (photos in `notes/assets/post_con_2026-11-30/`) |
+| **Taking over Main (e.g. Hermes)** | **[Main handover 2026-11-30](notes/Main_Handover_2026-11-30.md)** |
 | Printing V5 parts | **[Print queue to 2026-11-28](notes/Print_Queue_Start_Here.md)**, [Print order](releases/v5/Vi_Gauntlet_X1C_V5_Draft/PRINT_ORDER.md), [Parts inventory](releases/v5/Vi_Gauntlet_X1C_V5_Draft/Inventory/V5_Parts_Inventory.md) |
 | Glue-up, paint, final assembly | **[Finishing plan](notes/Finishing_Plan_2026-11-28.md)**, [Finishing Start Here](notes/Finishing_Start_Here.md) |
 | LEDs, wiring, WLED, firmware | [LED_Wiring_Start_Here](notes/LED_Wiring_Start_Here.md) |
@@ -45,12 +47,14 @@ tags:
 - Bambu Studio slice: #3.
 
 ## Pending owner decisions
-- Button LEDs: always-on (one extra 5V wire + 470 Ω per LED) or not wired.
-- Whether a 0.6 mm nozzle is available and whether to use a faster left-arm profile (web reports: little gain on Bambu printers; see Print queue). Fallback finish for the left arm if prints run late (Main / Finishing).
-- Part labelling (owner note 2026-11-21): parts need IDs in Bambu Studio and physically. Options: marker/tape now; owner adds text in Bambu Studio; or Claude engraves IDs on hidden inner faces of the left-arm shells (geometry change, needs approval).
-- Whether to flatten the lens undersides (cosmetic; they print fine as is).
+- **V6 (see the V6 note):** measure one finger (band post-to-post, straight and fully bent); choose the stronger black band; snaps only or M2 screws/magnets where snaps are weak; PTFE tube size; retrofit existing parts or reprint as V6; is the left gauntlet still wanted; next event date.
+- Superseded 11-30: button LEDs (dropped 11-28), 0.6 mm nozzle / left-arm fallback (deadline passed), part labelling (now V6 R5), lens undersides (cosmetic, as printed).
 
 ## Latest actions (newest first; one short entry each)
+### 2026-11-30 21:40 CET, Claude (Main)
+- Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.
+- Sync: PUSHED (see git log).
+
 ### 2026-11-30 20:15 CET, Claude (Main)
 - Owner V6 clarifications recorded (Decision Log, V6 note, issues): R7 thumb = same as fingers; R1 reinforce posts; R3 tight snap covers for string repair; R4 swap at a con; new R8 stronger black bands (#28).
 - Sync: PUSHED (see git log).

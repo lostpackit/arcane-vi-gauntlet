@@ -25,6 +25,7 @@ tags: [arcane, vi, 3d-printing, dashboard]
 
 ## Start Here notes (one per workstream)
 - **[[V6_Improvements_Start_Here|V6 improvements after the comic con]]** (current)
+- [[Main_Handover_2026-11-30|Main role handover (e.g. to Hermes)]]
 - **[[Deadline_Plan_2026-11-28|Deadline plan to 2026-11-28]]** (Main)
 - [[Conversation_Starters|Topic conversations: who owns what]]
 - [[Print_Queue_Start_Here|Print queue to 2026-11-28]]

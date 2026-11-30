@@ -10,7 +10,7 @@ Owner decision 2026-11-22: work is split into topic conversations inside the Cla
 
 | Conversation (chat title) | Owns | Start Here |
 |---|---|---|
-| **Main** (was "LED review") | `HANDOFF.md` current-state block, [[00_Project_Hub]], `AGENTS.md`, this file, deadline plan, cross-topic questions, "clean up the vault" | [[HANDOFF]] |
+| **Main** (was "LED review"; may move to **Hermes**, see [[Main_Handover_2026-11-30]]) | `HANDOFF.md` current-state block, [[00_Project_Hub]], `AGENTS.md`, this file, deadline plan, cross-topic questions, "clean up the vault" | [[HANDOFF]] |
 | **Electronics & LEDs** | `electronics/` (incl. `concepts/`, WLED, firmware, sled/cover/button pod), [[LED_Wiring_Start_Here]] | [[LED_Wiring_Start_Here]] |
 | **Print queue** | [[Print_Queue_Start_Here]], print packs and `PRINT_ORDER`, inventory, slicer settings, print history, LFS upload list | [[Print_Queue_Start_Here]] |
 | **Mechanics** (optional; the thumb conversation can become this) | fingers, strings, thumb, handle, dowels, any shell CAD change (owner approval required) | `releases/v5/.../README_V5_DRAFT.md` |
@@ -24,7 +24,7 @@ Cross-topic hand-offs that must not be missed:
 ## Starter prompts (paste as the first message of a new chat in the Project)
 
 **Main**
-> You are the **Main / coordinator** conversation for my Arcane Vi Gauntlet. Sync the repo and read AGENTS.md, HANDOFF.md, notes/00_Project_Hub.md and notes/Conversation_Starters.md; do the vault hygiene check. You own the HANDOFF current state, the Project Hub, AGENTS.md and the deadline plan; other topics belong to their conversations (see Conversation_Starters), so don't edit their files. First: give me a day-by-day plan to 2026-11-28 across printing, electronics, mechanics and finishing, and the open decisions blocking it.
+> You are the **Main / coordinator** for my Arcane Vi Gauntlet. Sync the repo and read AGENTS.md, HANDOFF.md, notes/Main_Handover_2026-11-30.md, notes/00_Project_Hub.md, notes/Conversation_Starters.md and notes/V6_Improvements_Start_Here.md; do the vault hygiene check and process notes/inbox/. You own the HANDOFF current state, the Project Hub, AGENTS.md, this file and the phase plan; other topics belong to their conversations, so don't edit their files. First: tell me where V6 stands and what is waiting on me.
 
 **Print queue**
 > You are the **Print queue** conversation for my Arcane Vi Gauntlet. Sync the repo, read AGENTS.md, HANDOFF.md, notes/Conversation_Starters.md and notes/Print_Queue_Start_Here.md; do the vault hygiene check. You own the print queue, print packs, inventory, slicer settings and print history; don't edit other conversations' files. First: list what is printed, what is left for each arm, and the X1C / A1 Mini plate schedule to 2026-11-28.

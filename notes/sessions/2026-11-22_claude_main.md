@@ -15,3 +15,4 @@
 ## 2026-11-30
 - 19:59 owner: con done, did well; V6 findings with 5 annotated photos. Added photos to notes/assets/post_con_2026-11-30, V6_Improvements_Start_Here (R1-R7), issues #22-#27, #14 comment; Test/Decision logs; HANDOFF current state, Hub, deadline plan closed.
 - 20:15 Owner V6 clarifications recorded; issue #28 (bands); comments on #22 #24 #25 #14.
+- 21:40 Owner may move Main to Hermes: handover note, HANDOFF refresh (topic table, pending decisions), Conversation_Starters Main row + prompt, Hub link.
