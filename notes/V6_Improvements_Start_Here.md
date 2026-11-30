@@ -27,6 +27,9 @@ The right gauntlet was built and worn at the comic con and did well (owner, 2026
 4. R8: the band listings (send title or screenshot: amzn.eu short links can't be opened from Claude's side).
 5. Retrofit the parts you have where possible, or reprint as V6? Is the left gauntlet still wanted (with V6 fingers)? Any next event or date?
 
+## Band geometry (agreed 2026-11-30)
+Owner measures one finger: band post-to-post distance with the finger **straight** and **fully bent**. Mechanics computes the same two numbers from the model (`originals/`, hinge rotation needed for the bent pose) and compares; if they match, the model is trusted for all ten fingers and the posts/carrier are sized from it. The printed fingers differ from the reference in places (knuckle caps built into the body, owner 11-27).
+
 ## Sequence (proposal)
 1. Interim repair of R1 on the current gauntlets (metal anchors), so they can be worn again.
 2. Mechanics designs R1 + R2 together (same area), then R3/R4 (snap features), R6 (bores), R5 (IDs on every exported file), R7.
