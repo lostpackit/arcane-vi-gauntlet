@@ -11,3 +11,6 @@
 - 01:50 Wrote owner LFS upload checklist (4 items, targets, manifests, pod hashes) into HANDOFF open-work queue.
 - 01:55 Merged Mechanics inbox (Main part): thumb V5.3 withdrawn (my V5.3 used the left-hand stock base on the right arm). Plan, HANDOFF, Hub updated; inbox note left for Print queue.
 - 02:35 Scheduled sweep: Finishing guide linked (HANDOFF, plan), rod 249 mm; HANDOFF archived to stay < 120.
+
+## 2026-11-30
+- 19:59 owner: con done, did well; V6 findings with 5 annotated photos. Added photos to notes/assets/post_con_2026-11-30, V6_Improvements_Start_Here (R1-R7), issues #22-#27, #14 comment; Test/Decision logs; HANDOFF current state, Hub, deadline plan closed.

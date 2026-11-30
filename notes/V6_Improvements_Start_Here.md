@@ -1,0 +1,34 @@
+---
+type: start-here
+owner_conversation: Main (backlog and sequence); design work: Mechanics
+tags: [v6, improvements, post-event, fingers, start-here]
+updated: 2026-11-30
+---
+
+# V6 improvements after the comic con (owner findings 2026-11-29/30)
+
+The gauntlets were built and worn at the comic con and did well (owner, 2026-11-30). During assembly and overnight after the event the owner found the issues below. Photos with the owner's notes: `notes/assets/post_con_2026-11-30/` (01–05). **Nothing below is designed or tested yet.** Rules unchanged: no CAD change without the owner's approval of the specific design; never claim a test that did not happen.
+
+| # | Owner finding (evidence) | Requirement | Direction to evaluate (not decided) | Issue |
+|---|---|---|---|---|
+| R1 | **Rubber-band posts at the knuckles popped off** overnight from the stress of the bands with the fingers bent (photo 05, 3 of 4 circled; photo 03) | Band anchors that survive the bands under constant load | Metal anchor through a drilled hole (2 mm steel pin, or the owner's M2 × 8 screws) instead of a printed post; or a thicker post with a fillet, printed so the layers run along the post. Interim repair of the current parts possible the same way | #22 |
+| R2 | **No clearance under the knuckle** to replace a band on the fingers closest to the fist (photo 04); owner wants **snap-in band replacement** (photo 02) | A band can be swapped without taking the finger or knuckle apart | Removable band carrier/clip that snaps in and out, or anchors moved to where a hook tool can reach | #23 |
+| R3 | **Super glue did not hold the finger covers** | Finger covers **and the top knuckle caps** snap-fit in place, removable for adjustment and repair | Snap clips/latches between shell pieces (Base_A/B, Middle_A/B, Tip, Detail) and the finger body tabs; knuckle caps the same | #24 |
+| R4 | Fingers should be **snap-fit into the finger slots** | Fingers latch into the knuckle slots and can be released | Latch on the slot `Piece` with a release tab, instead of the 0.15 mm press fit | #25 |
+| R5 | **All parts numbered** for assembly | Every printed part carries its ID | Embossed/debossed ID on a hidden face of every part (shells, finger pieces, inserts) | #26 |
+| R6 | String **sticks a little** in the slots, depending on the string | String paths take a **glued-in PTFE tube** | Widen string bores/slots to the tube's outer diameter + clearance (current bores 3.3–3.85 mm; 4 × 2 mm PTFE needs about 4.3 mm); confirm the tube size the owner has | #27 |
+| R7 | Thumb: "connect somehow" (photo 01, thumb disc and the lower post circled) | A solid, defined thumb connection | Needs the owner's description of what was wrong at the event; relates to V5.5 thumb fix and #14 | #14 |
+
+## Open questions for the owner
+1. R1: a close photo of one broken post (where it snapped) and the band size used.
+2. R3/R4/R2: snaps only, or are small screws (M2, owner has them) or magnets acceptable where snaps are weak?
+3. R6: which PTFE tube (outer / inner diameter) do you have or want?
+4. R7: what happened with the thumb at the event, and what should it do (fixed or moving)?
+5. Retrofit the parts you have where possible, or reprint as V6? Any next event or date?
+
+## Sequence (proposal)
+1. Interim repair of R1 on the current gauntlets (metal anchors), so they can be worn again.
+2. Mechanics designs R1 + R2 together (same area), then R3/R4 (snap features), R6 (bores), R5 (IDs on every exported file), R7.
+3. Test print one finger with all changes before printing ten.
+
+Related: [[HANDOFF]] · [[Mechanics_Start_Here]] · [[Finishing_Finger_Parts_List]] · [[03_Decision_Log]] · [[04_Test_Log]]

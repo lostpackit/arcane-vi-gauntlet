@@ -31,6 +31,11 @@ For each test, add a separate note from [[templates/Validation_Template]] or app
 | 2026-11-15 | V5.1 remote LFS readback | PASS (16/16) | Asset commit `030b461ea3a0ca205c045aa3de6da7a0f3b803f9`; path-filtered fetch to an empty independent cache, all SHA-256 values matched the manifest; `git lfs fsck` passed. |
 | 2026-11-15 | V5.2 digital assembly, LED-strip, wire-path and finger-fit simulation | PASS (computed); wire link fixed 2 → 4 mm; hand strip corrected to 33 LEDs | `releases/v5/Vi_Gauntlet_X1C_V5_Draft/V5_2_SIMULATION_REPORT.md` |
 | 2026-11-18 | T2 knuckle-slot coupon (owner print) | **PASS: finger fits.** Orientation changed by owner; supports filled the string bore. Part heavy at default slicer settings | owner report in chat; GitHub issue #5 |
+| 2026-11-29/30 | **Comic con: both gauntlets worn** | **PASS (owner): built, went to the con, did well** | owner in chat 2026-11-30 |
+| 2026-11-30 | Rubber-band posts at the knuckles (stock finger parts) under constant band load overnight, fingers bent | **FAIL (owner):** posts popped off (3 of 4 circled) | photos `notes/assets/post_con_2026-11-30/03, 05` |
+| 2026-11-30 | Band replacement on the fingers nearest the fist | **FAIL (owner):** no clearance under the knuckle | photo 04 |
+| 2026-11-30 | Super glue on the finger covers | **FAIL (owner):** did not hold | owner in chat |
+| 2026-11-30 | String movement in the slots | **PARTIAL (owner):** sticks a little, depending on the string | owner in chat |
 | 2026-11-20 | Glow-in-the-dark blue PETG for covers (owner, A1 Mini) | **FAIL: wet filament, stringing and popping after 2 tries.** Switched to transparent PLA | owner report in chat |
 | 2026-11-22 | Spare R_02 as L_04 (computed) | **PASS (digital):** seam faces 0.6–1.8 % mismatch; v2 spare-match set L_08/L_09/L_11 (one R_02 hole toward L_09 unpartnered) | `V5_4_Spare_Twins/` |
 | 2026-11-22 | Spare R_05 / R_01 as left L_06 / L_03 (computed) | **PASS (digital):** mirror-twin seam faces match within 1.2–2.0 % (R_05) and 0.2–1.7 % (R_01) of face area; ~96–98 % of surface within 0.6 mm; dowel holes differ → `L_04/L_09/L_11_*_SPAREMATCH` with relocated holes, all new holes fully in material; old holes plugged (checked by point tests) | `V5_4_Spare_Twins/V5_4_spare_twins_log.json` |

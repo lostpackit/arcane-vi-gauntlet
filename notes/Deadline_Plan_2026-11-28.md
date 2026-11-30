@@ -6,6 +6,8 @@ updated: 2026-11-25
 version: 2
 ---
 
+> **Closed 2026-11-30:** both gauntlets were built and worn at the comic con (owner). Follow-up: [[V6_Improvements_Start_Here]].
+
 # Deadline plan: both gauntlets working and painted by Sat 2026-11-28 (v2, 2026-11-25 00:45)
 
 Owned by **Main** ([[Conversation_Starters]]). Topic details live in each topic's notes; this page only sequences them. v1 (2026-11-22) assumed the right arm printed by Mon night; it finished Tue 23:36, so v2 re-plans from Wed 11-25. Nothing below is a physical result unless the owner reported it.
