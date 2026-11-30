@@ -27,7 +27,7 @@ tags:
 | What has been tested | [Test log](notes/04_Test_Log.md), [Release gates](docs/RELEASE_GATES.md) |
 
 ## Current state (2026-11-30, Main)
-- **Deadline met: both gauntlets were built and worn at the comic con and did well** (owner, 2026-11-30).
+- **Comic con done: the right gauntlet was built and worn and did well** (owner, 2026-11-30). The left arm was skipped on 11-27 (Decision Log); its shells are partly printed (see Print queue).
 - **Now: V6 improvements** from the owner's post-event findings: [V6_Improvements_Start_Here](notes/V6_Improvements_Start_Here.md) (R1 band posts broke, R2 band replacement access, R3 snap-fit covers + knuckle caps, R4 fingers snap into slots, R5 part numbers, R6 PTFE-ready string paths, R7 thumb connection). Issues #22–#27, #14. Photos: `notes/assets/post_con_2026-11-30/`. Design work belongs to **Mechanics**; nothing designed yet; owner questions listed in the backlog note.
 - Earlier detail (deadline build, electronics, finishing) is in the archived entries and the topic Start Here notes; V4 stays NO-GO.
 

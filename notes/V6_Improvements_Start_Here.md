@@ -7,7 +7,7 @@ updated: 2026-11-30
 
 # V6 improvements after the comic con (owner findings 2026-11-29/30)
 
-The gauntlets were built and worn at the comic con and did well (owner, 2026-11-30). During assembly and overnight after the event the owner found the issues below. Photos with the owner's notes: `notes/assets/post_con_2026-11-30/` (01–05). **Nothing below is designed or tested yet.** Rules unchanged: no CAD change without the owner's approval of the specific design; never claim a test that did not happen.
+The right gauntlet was built and worn at the comic con and did well (owner, 2026-11-30); the left arm was skipped on 11-27. During assembly and overnight after the event the owner found the issues below. Photos with the owner's notes: `notes/assets/post_con_2026-11-30/` (01–05). **Nothing below is designed or tested yet.** Rules unchanged: no CAD change without the owner's approval of the specific design; never claim a test that did not happen.
 
 | # | Owner finding (evidence) | Requirement | Direction to evaluate (not decided) | Issue |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ The gauntlets were built and worn at the comic con and did well (owner, 2026-11-
 2. R3/R4/R2: snaps only, or are small screws (M2, owner has them) or magnets acceptable where snaps are weak?
 3. R6: which PTFE tube (outer / inner diameter) do you have or want?
 4. R7: what happened with the thumb at the event, and what should it do (fixed or moving)?
-5. Retrofit the parts you have where possible, or reprint as V6? Any next event or date?
+5. Retrofit the parts you have where possible, or reprint as V6? Is the left gauntlet still wanted (with V6 fingers)? Any next event or date?
 
 ## Sequence (proposal)
 1. Interim repair of R1 on the current gauntlets (metal anchors), so they can be worn again.

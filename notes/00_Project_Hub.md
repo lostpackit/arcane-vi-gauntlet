@@ -44,7 +44,7 @@ tags: [arcane, vi, 3d-printing, dashboard]
 - [[sessions/README|Per-agent session logs]]
 
 ## Current status (2026-11-30)
-**Both gauntlets were built and worn at the comic con (owner: did well).** Next phase: V6 improvements to the fingers, bands, covers, string paths and thumb, see [[V6_Improvements_Start_Here]].
+**The right gauntlet was built and worn at the comic con (owner: did well); the left arm was skipped on 11-27.** Next phase: V6 improvements to the fingers, bands, covers, string paths and thumb, see [[V6_Improvements_Start_Here]].
 
 ## Agent reminder
 After **every** project action, record the result in your own dated session note and update [[HANDOFF]]. Push at completed atomic checkpoints. A local edit is not a cross-agent update until committed and pushed.
