@@ -68,3 +68,8 @@ Sync: PUSHED commit `e97e9b3fec644ba5dee4baa762699c129d6d8e2e` to `origin/v6-own
 | Left gauntlet | Engineering default: retain left-hand V6 parity in design outputs, but defer printing; right-hand representative coupon first. | ASSUMPTION pending owner requirement. |
 
 This packet unblocks Mechanics for a representative non-production coupon only; it does not clear physical, Bambu, wearability, band-selection, or release gates.
+
+## Synchronization
+
+- Committed documentation-only packet as `e7faa2cab7ca18ed7ae82e01ca456034cead0aef` on non-production branch `v6-owner-input-gate`.
+- Pushed and verified `origin/v6-owner-input-gate` resolves to the same commit. Temporary `.hydrated-v6/` inputs remain untracked and are not part of the commit.
