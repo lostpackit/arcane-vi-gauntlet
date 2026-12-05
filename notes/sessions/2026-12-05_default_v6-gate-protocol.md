@@ -35,4 +35,5 @@ The repository has no literal `needs_input` format. If an external V6 gate requi
 
 ## Session exit
 - No CAD or production branch changed.
-- Handoff updated with this protocol inspection; commit/push verification follows.
+- Handoff updated with this protocol inspection. Documentation-only commit `b712f359f188aa5ba9e66e8e6dfe51478fe5c01c` was pushed to `origin/v6-owner-input-gate`; remote ref readback matched.
+- The pre-existing untracked `.hydrated-v6/` directory was not staged or modified.
