@@ -55,7 +55,7 @@ tags:
 - **BLOCKED:** canonical seven-input packet recorded in `notes/sessions/2026-12-05_default_v6-owner-input-gate.md`; only explicit owner confirmations remain resolved (thumb R1–R6 requirement; Bowden PTFE dimensions 4 mm OD × 2 mm ID).
 - Missing owner/physical gates are explicitly named: stronger-band listing + one-finger return/curl result; straight/fully-bent post spacing; PTFE material/adhesive; thumb actuation/correct-hand mount; fastener policy; retrofit/reprint scope; left-gauntlet requirement.
 - No CAD edit, fabrication, physical validation, or release claim. Temporary `.hydrated-v6/` remains untracked.
-- Next: owner supplies the seven missing inputs/measurements; Mechanics remains blocked. Sync: LOCAL pending documentation commit.
+- Next: owner supplies the seven missing inputs/measurements; Mechanics remains blocked. Sync: PUSHED `16f835c` to `origin/v6-owner-input-gate`; remote ref verified.
 
 ### 2026-12-05 16:35 UTC, Hermes (V6 owner-input gate)
 - Read-only issue/CAD inspection recorded in the session note; owner authorized Bowden PTFE 4 mm OD × 2 mm ID. Hydrated `.hydrated-v6/` inputs remain untracked; no CAD or physical validation claim. Protocol note: no literal `needs_input` schema exists, so the detailed session packet plus concise BLOCKED handoff is authoritative.
