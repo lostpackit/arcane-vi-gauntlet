@@ -1,4 +1,6 @@
-# LED and electronics order list — both gauntlets (Claude, 2026-11-15)
+# LED and electronics order list — historical record (Claude, 2026-11-15)
+
+> **Historical notice:** the 83-pixel and old ESP32/74AHCT125 sections below are superseded. Current hardware is the Adafruit Sparkle Motion Mini 6160 with one complete 160-pixel BTF strip per arm; use `HARDWARE_AS_BOUGHT.md` and `notes/LED_Wiring_Start_Here.md` for current setup.
 
 > **Status 2026-11-21:** the strip and controller choices below are superseded. Bought and received: BTF 5 mm SMD2020 160/m strip (1 m) and one Adafruit Sparkle Motion Mini; see [[electronics/HARDWARE_AS_BOUGHT]] and [[notes/LED_Wiring_Start_Here]] for current hardware and the 91-LED layout. The rest of this list is kept for history and for the parts still to order.
 

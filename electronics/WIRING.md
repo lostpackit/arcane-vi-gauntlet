@@ -1,40 +1,41 @@
-# 5 V wiring — reference, per gauntlet (NOT electrical sign-off)
+# 5 V wiring — active Sparkle Motion Mini reference (not electrical sign-off)
 
-Two independent copies: one for left, one for right. **Reference board ESP32-WROOM-32 DevKit**, not a verified XIAO pinout. Controller board power input and USB/VIN isolation MUST be checked against its exact schematic.
+Two independent copies: one for left, one for right. The current controller is the **Adafruit Mini Sparkle Motion 6160**; the current LED strip is the complete **BTF 5 mm / 160-pixel, 5 V strip per arm**. This note records the intended topology, not a completed electrical safety test.
 
 ```mermaid
 flowchart TD
-  BANK["Protected 5 V USB bank >=3 A"] --> FUSE["Inline 3 A fuse on +5 V near bank"]
-  FUSE --> BUS["+5 V insulated distribution"]
-  BANK --> G["Common GND / 0 V"]
-  BUS --> LED["+5 V injection in parallel: ring, hand, crystal"]
-  BUS --> ESP["ESP32 approved 5 V power input"]
-  BUS --> SHIFT["74AHCT125 VCC 5 V"]
-  G --> LEDG["All LED grounds"]
-  G --> ESPG["ESP32 GND"]
-  G --> SHG["74AHCT125 GND and /OE low"]
-  GPIO["ESP32 GPIO16 (3.3 V)"] --> IN["74AHCT125 A"]
-  OUT["74AHCT125 Y (5 V)"] --> R["330–470 ohm resistor"]
-  R --> FIRST["Ring DIN"]
-  FIRST --> CHAIN["Ring DOUT -> Hand DIN -> Crystal DIN"]
-  A["GPIO25 input pull-up"] --> SWA["Button A normally open -> GND"]
-  B["GPIO26 input pull-up"] --> SWB["Button B normally open -> GND"]
-  BUS --> CAP["1000 uF >=10 V across LED +5 V/GND near first LED"]
-  G --> CAP
+  USB["USB-C power bank / cable"] --> BOARD["Sparkle Motion Mini 6160"]
+  BOARD -->|"5V / GPIO32 / G"| STRIP["160-pixel strip: DIN at input end"]
+  BOARD -->|"GPIO14 + internal pull-up"| A["Button A -> GND"]
+  BOARD -->|"GPIO27 + internal pull-up"| B["Button B -> GND"]
+  BOARD --> G["Common GND"]
 ```
 
-**Wiring table**: GPIO16 LED data through level shifter/resistor; GPIO25 mode button to GND; GPIO26 action button to GND; 74AHCT125 powered from 5 V with /OE tied low, common ground; capacitor across LED rails observing polarity. All unused shifter inputs need defined states per datasheet. If Adafruit #6066 is selected, use its actual documented pinout, not the bare-IC pinout.
+## Active pin and wiring table
 
-**Critical details**:
-- Power each LED zone in **parallel** from fused 5 V distribution; data is daisy-chained only if all three RGB pixel types are electrically/protocol compatible. Check data direction and color order.
-- Keep controller→first pixel lead short; level shift 3.3→5 V. For long inter-zone leads, evaluate buffered outputs instead of assuming reliability.
-- Place connectors on cavity side of ring notch; CAD audit found ~7 mm passage but did **not** verify connector fit. Strain relieve all moving cables.
-- Place controller/bank at accessible cuff or belt, not sealed in bonded shells; reachable disconnect; protect from skin pressure. No charging while worn.
-- Test with 3–5 LEDs before full installation. Measure voltage drop, peak current, bank auto-off, fuse/connector heating, 30-minute temperature and button ergonomics.
-- Software brightness cap/current estimate is **not a fuse**. Final current, power connector and board power scheme require electrical review.
+| Sparkle Motion Mini pad | Connects to | Notes |
+|---|---|---|
+| `5V` | strip red `+5V` | Board is USB-C powered; keep polarity verified before power |
+| `32` | strip green `DIN` | Board provides the level-shifted LED output |
+| `G` | strip white `GND`, and both button grounds | Common ground |
+| `14` | Button A switch leg to GND | Internal pull-up; use diagonally opposite switch legs |
+| `27` | Button B switch leg to GND | Internal pull-up; use diagonally opposite switch legs |
+| USB-C | 5 V power source | USB-C only; no USB-A adapter assumption |
 
-**V5 caution**: ring trough is digitally open in draft; accent/crystal mounting and tendon-safe cable paths are still unresolved.
+The onboard JST-SH sockets are not the LED connection: leave the STEMMA QT and GPIO13 input sockets empty unless a separate approved design says otherwise. Keep the removed far-end strip connector and all bare cut pads insulated and away from metal. The current WLED setup is length 160 with segments used to disable lead-in/hidden pixels; the physical strip remains one continuous strip per arm.
 
-## Claude review note — 2026-11-14
+## Active layout reference
 
-With the recommended 144 LEDs/m strip the chain is ring 50 → hand 34 → crystal 9 (93 px per arm). The diagram is unchanged. Two points become firmer: the WLED current limit is required (1000 mA start, 93 px can exceed the 3 A fuse at full white), and each zone should get its own 5 V/GND feed as drawn. Details: [LED_STRIP_COMPARISON](LED_STRIP_COMPARISON.md).
+Use `notes/LED_Wiring_Start_Here.md` as the source for the owner's counted indices: lead-in `0–10`, ring `11–122`, hand/channel `125–148`, crystal `149–159`, with hidden gaps. Do not substitute the historical 83- or 91-pixel diagrams.
+
+## Safety and owner hardware checks still required
+
+- Inspect every solder joint for bridges, loose strands and exposed conductors before power.
+- Confirm strip `+5V/DIN/GND` labels and data direction at the actual input end.
+- Start with a short, accessible test; then verify the complete strip at the documented WLED limiter.
+- Check USB-C source behaviour, connector/pigtail temperature, strip temperature, enclosure/cover clearance and button ergonomics. These are owner hardware tests, not host-verifiable results.
+- Keep a reachable disconnect; do not charge while worn; protect wires from moving fingers and sharp shell edges.
+
+## Historical wiring — superseded, retained for traceability
+
+The former ESP32-WROOM-32 DevKit + external 74AHCT125 plan used GPIO16 for LED data and GPIO25/26 for buttons, with a separate level shifter, inline resistor, breadboard/perfboard and 91/83-pixel layouts. It is not the purchased Sparkle Motion Mini configuration and must not be used for current assembly. Historical references remain in `electronics/ORDER_LIST.md`, `electronics/BOM.md`, and archived session notes.

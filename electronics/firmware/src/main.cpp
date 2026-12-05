@@ -28,21 +28,31 @@
 #define LIMIT_MA 1000            // estimated LED current ceiling per arm
 #endif
 
-// Layout: default = 144 LEDs/m strip (ring 55, hand 25, crystal 11 = 91; BTF 2020 160 LEDs/m).
-// Build with -DLAYOUT_60 for the 60 LEDs/m layout (21 / 10 / 4 = 35), -DRING_ONLY to drive the ring alone.
+// Layout: active default = the complete 160-pixel BTF 160 LEDs/m strip.
+// -DLEGACY_91 selects the historical cut-strip layout (91 pixels).
+// -DLAYOUT_60 selects the historical 60 LEDs/m fallback (35 pixels).
 // V5.1: one strip runs from the ring down the hand channel and passes under the crystal well, so
 // "crystal" is simply the last pixels of the hand strip.
 #ifdef LAYOUT_60
 constexpr int RING = 21, HAND_FULL = 10, CRYSTAL_FULL = 4;
+#elif defined(LEGACY_91)
+constexpr int RING = 55, HAND_FULL = 25, CRYSTAL_FULL = 11;
 #else
-constexpr int RING = 55, HAND_FULL = 25, CRYSTAL_FULL = 11;   // BTF 2020 5 mm, 160 LEDs/m (purchased)
+constexpr int RING = 112, HAND_FULL = 24, CRYSTAL_FULL = 11;  // active zones; COUNT is the full strip (hidden gaps are WLED-only)
 #endif
 #ifdef RING_ONLY
 constexpr int HAND = 0, CRYSTAL = 0;
 #else
 constexpr int HAND = HAND_FULL, CRYSTAL = CRYSTAL_FULL;
 #endif
-constexpr int COUNT = RING + HAND + CRYSTAL;
+constexpr int COUNT =
+#if defined(LAYOUT_60)
+  RING + HAND + CRYSTAL;
+#elif defined(LEGACY_91)
+  RING + HAND + CRYSTAL;
+#else
+  160;
+#endif
 
 constexpr uint32_t FRAME_MS = 25, DEBOUNCE_MS = 35, LONG_MS = 850, DOUBLE_MS = 360, FLASH_MS = 350;
 constexpr uint32_t BREATH_MS = 2244, CHARGE_MS = 2600, RING_REV_MS = 1400, HAND_RUN_MS = 1300,

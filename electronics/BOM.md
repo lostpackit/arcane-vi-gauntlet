@@ -1,6 +1,8 @@
 > **Current order list:** [ORDER_LIST.md](ORDER_LIST.md). The sections below are historical.
 
-# Bill of materials — candidates for two gauntlets (not order-ready)
+# Bill of materials — historical design record
+
+> **Historical notice:** this BOM contains superseded ESP32/74AHCT125 and 83-pixel planning material. Current hardware is recorded in `HARDWARE_AS_BOUGHT.md` and `notes/LED_Wiring_Start_Here.md`. It is not order-ready.
 
 | Part | Quantity total | Proposed specification | Status / verification |
 |---|---:|---|---|

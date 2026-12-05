@@ -51,6 +51,10 @@ tags:
 - Superseded 11-30: button LEDs (dropped 11-28), 0.6 mm nozzle / left-arm fallback (deadline passed), part labelling (now V6 R5), lens undersides (cosmetic, as printed).
 
 ## Latest actions (newest first; one short entry each)
+### 2026-12-05 13:06 UTC, default (Hermes electronics/firmware audit)
+- Repository-root diff and source assertions PASS; active values are present in all five checked source/report groups. HANDOFF is 116 lines. Next: commit and push non-production branch, verify remote ref.
+- Sync: LOCAL (branch/session audit in progress).
+
 ### 2026-11-30 21:40 CET, Claude (Main)
 - Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.
 - Sync: PUSHED (see git log).

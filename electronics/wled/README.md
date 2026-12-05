@@ -1,8 +1,8 @@
-# WLED (preferred) — setup for Claude to validate
+# WLED (preferred) — active setup and historical presets
 
-The primary layout is [presets_144.json](presets_144.json) for **83 LEDs per arm** at 144 LEDs/m. [presets.json](presets.json) is the **35-LED fallback** at 60 LEDs/m. Both are starter examples, not exported, tested WLED backups. Install supported WLED on two ESP32-class controllers, one per gauntlet. Configure 5 V WS2812-compatible RGB output, reference GPIO16 and an appropriate software LED current limit in **Config → LED Preferences**. Configure 2 pushbuttons on reference GPIO25/26; actual GPIOs depend on selected board. Back up settings before preset import.
+The active setup is `presets_wled16_whole_strip.json`: 160 pixels per arm on an Adafruit Sparkle Motion Mini 6160, LED GPIO 32, buttons GPIO 14/27, and a 1000 mA starting limit. The older `presets_144.json` (83 pixels) and `presets.json` (35 pixels) are historical starter examples, not the current hardware setup and not device backups. Back up settings before preset import.
 
-**Fallback segments**: [0,21) ring, [21,31) hand, [31,35) crystal. IDs 21–25 are button-action API macros. See the preset fixes below for current button behavior.
+**Historical 35-pixel fallback segments**: [0,21) ring, [21,31) hand, [31,35) crystal. IDs 21–25 are button-action API macros. Do not apply this fallback to the active 160-pixel strip.
 
 **WLED Time & Macros button mapping**:
 - A short → 21; A long → 22.
@@ -14,7 +14,7 @@ The current one-shot flash playlist returns to idle, not the previously running 
 
 Official docs: https://kno.wled.ge/features/presets/ ; https://kno.wled.ge/features/macros/ ; https://kno.wled.ge/interfaces/json-api/
 
-## 144 LEDs/m layout (Claude, 2026-11-14)
+## Historical 144 LEDs/m layout (Claude, 2026-11-14)
 
 [presets_144.json](presets_144.json) uses the V5.1 recommended strip: 83 LEDs, ring `[0,50)`, hand `[50,73)`, crystal `[73,83)` (the crystal is lit by the end of the hand strip). Set the current limit to 1000 mA to start. Effect IDs, speeds and macros are untested. For a ring-only build, set LED count 50 and delete the hand and crystal segments. Speeds tuned for 21 pixels may look slower on 50 and will need adjusting on the device.
 

@@ -30,7 +30,11 @@ Owner has: **both LED strips**, **the buttons**, **the ESP32 boards (both)**, **
 
 GPIO 14 and 27 are general-purpose pins; the ADC2 note in Adafruit's guide only affects analog reads, not buttons. Avoid GPIO 0 (boot button) and 25/26 (serial).
 
-## LED layout per arm (160 LEDs/m, pitch 6.25 mm)
+## Historical cut-strip layout (superseded; 2026-11-21)
+
+The following 91-pixel table is retained as purchase-era history only. It is **not** the active configuration: the owner chose the whole 160-pixel strip per arm on 2026-11-22. See [[notes/LED_Wiring_Start_Here]] for the active dry-fit and WLED indices.
+
+## Historical LED layout per arm (160 LEDs/m, pitch 6.25 mm)
 
 | Zone | LEDs | Length | Fit (from CAD) |
 |---|---|---|---|
