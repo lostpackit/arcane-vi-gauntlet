@@ -54,7 +54,7 @@ tags:
 ### 2026-12-05 12:47 UTC, Hermes (V6 owner-input gate)
 - Read HANDOFF, V6 Start Here, required release/sync notes, and GitHub issues #14 and #22–#28 with comments. Recorded the owner-input packet in `notes/sessions/2026-12-05_default_v6-owner-input-gate.md`; known baseline is black silicone 12 × 4 × 0.6 mm (Amazon.de B0H6GG6SYY), not a selected stronger band.
 - **BLOCKED:** stronger-band listing/dimensions and one-finger return-versus-curl test, straight/bent post spacing, complete PTFE specification/adhesive, thumb actuation/correct-hand mount, fastener policy, retrofit/reprint scope, and left-gauntlet requirement are still missing. No CAD or physical validation performed.
-- Next: owner supplies the missing measurements/decisions before Mechanics begins V6 design. Sync: LOCAL pending commit/push.
+- Next: owner supplies the missing measurements/decisions before Mechanics begins V6 design. Sync: PUSHED `e97e9b3fec644ba5dee4baa762699c129d6d8e2e` to `origin/v6-owner-input-gate`; remote ref verified.
 
 ### 2026-11-30 21:40 CET, Claude (Main)
 - Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.

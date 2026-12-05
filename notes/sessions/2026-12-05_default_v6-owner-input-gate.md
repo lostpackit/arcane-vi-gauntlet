@@ -35,4 +35,4 @@ No design decision can be safely made from the current record. The V6 mechanics 
 ## Next owner response required
 Provide the seven missing decisions/measurements listed in the task acceptance, especially the stronger band listing and test results, straight/bent post spacing, complete PTFE specification plus adhesive, thumb actuation/correct-hand mount, fastener policy, retrofit/reprint scope, and left-gauntlet requirement.
 
-Sync: LOCAL pending commit/push of this documentation checkpoint.
+Sync: PUSHED commit `e97e9b3fec644ba5dee4baa762699c129d6d8e2e` to `origin/v6-owner-input-gate`; remote ref verified.
