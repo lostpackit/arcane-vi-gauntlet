@@ -51,9 +51,9 @@ tags:
 - Superseded 11-30: button LEDs (dropped 11-28), 0.6 mm nozzle / left-arm fallback (deadline passed), part labelling (now V6 R5), lens undersides (cosmetic, as printed).
 
 ## Latest actions (newest first; one short entry each)
-### 2026-12-05 13:08 UTC, default (Hermes electronics/firmware audit)
-- Committed and pushed all scoped changes as `4f3905a`; `git ls-remote` verified the exact remote branch hash. Owner blockers and explicit non-results are in `electronics/ISSUES_9_13_AUDIT.md`.
-- Sync: PUSHED `4f3905a` (final sync note pending).
+### 2026-12-05 13:10 UTC, default (Hermes electronics/firmware audit)
+- Final handoff sync committed as `cd870fa`; local branch is clean and exactly matches the remote branch. Task ready for completion.
+- Sync: PUSHED `cd870fa`.
 
 ### 2026-11-30 21:40 CET, Claude (Main)
 - Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.
