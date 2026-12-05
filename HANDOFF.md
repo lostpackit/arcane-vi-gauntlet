@@ -4,7 +4,7 @@ project: arcane-vi-gauntlet
 status: active
 updated_date: 2026-12-05
 last_agent: Hermes (V6 CAD evidence)
-sync_state: local
+sync_state: pushed
 tags:
   - handoff
   - agents
@@ -54,7 +54,7 @@ tags:
 ### 2026-12-05 16:55 UTC, Hermes (V6 CAD evidence)
 - **PASS (digital extraction):** hydrated original finger reference and current R/L V5.1 shell-13 models; exact hashes and mesh envelopes recorded in `audits/v6_finger_ptfe_geometry_2026-12-05.md`.
 - PTFE target is **4.30 mm clear diameter** (4.0 mm OD + 0.15 mm radial allowance); documented current finger bores are **3.4–3.8 mm**, hence 0.50–0.90 mm below target. Static CAD has no bend parameter or labelled post datums: straight/fully-bent band-post centre spacing remains **UNKNOWN**, not fabricated.
-- Added `tools/measure_v6_finger_ptfe.py` and dated evidence report. No physical validation or release approval claimed. Sync: LOCAL pending commit/push.
+- Added `tools/measure_v6_finger_ptfe.py` and dated evidence report. No physical validation or release approval claimed. Sync: PUSHED `99b0589718f4de9b01ee8c0049ff5d3989de993b` to `origin/evidence/v6-finger-ptfe-2026-12-05`; remote ref verified.
 
 ### 2026-12-05 16:50 UTC, Hermes (V6 owner-input gate)
 - **BLOCKED:** canonical seven-input packet recorded in `notes/sessions/2026-12-05_default_v6-owner-input-gate.md`; only explicit owner confirmations remain resolved (thumb R1–R6 requirement; Bowden PTFE dimensions 4 mm OD × 2 mm ID).
