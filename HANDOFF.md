@@ -51,6 +51,36 @@ tags:
 - Superseded 11-30: button LEDs (dropped 11-28), 0.6 mm nozzle / left-arm fallback (deadline passed), part labelling (now V6 R5), lens undersides (cosmetic, as printed).
 
 ## Latest actions (newest first; one short entry each)
+### 2026-12-05 12:50 UTC, Hermes (slicing validation packet)
+- Cloned `lostpackit/arcane-vi-gauntlet` at `73c6a7d23b13e0c4902401fcb507bdd6498f722b`; fetched `origin`, clean branch. Read mandatory context and began evidence packet for issues #3–#8/#15. `git lfs` is unavailable in this worker environment; no LFS status inferred.
+- Session log: `notes/sessions/2026-12-05_hermes_slicing-validation-packet.md`. Next: inspect canonical V5 files, surrogate slices, test log, and issue records; then write packet.
+- Sync: LOCAL (packet work in progress; no push yet).
+
+### 2026-12-05 12:51 UTC, Hermes (slicing validation packet)
+- Inventory found root `Vi_Gauntlet_X1C_V5_Draft/` and `Vi_Gauntlet_V5_Print_Pack/` 3MF entries at 129–132 bytes (pointer-sized), plus a parallel `releases/v5/Vi_Gauntlet_X1C_V5_Draft/` tree. `git lfs` is unavailable, so hydration/hash state remains UNKNOWN; report will cite exact paths and avoid treating pointers as usable geometry.
+- Evidence: session log and `find` inventory. Next: read PRINT_ORDER, canonical release manifests/build logs, surrogate CSVs, test log and issues.
+- Sync: LOCAL (in progress).
+
+### 2026-12-05 12:52 UTC, Hermes (slicing validation packet)
+- Read root and release `PRINT_ORDER.md` plus `notes/04_Test_Log.md`. Evidence: root pack says draft/unprinted and surrogate-only; release copy records historical owner reports while no Bambu Studio slice is recorded. Test log distinguishes computed/owner-reported results from independently verified gates.
+- Next: inspect issue records and release/surrogate evidence; then draft packet.
+- Sync: LOCAL.
+
+### 2026-12-05 12:53 UTC, Hermes (slicing validation packet)
+- Read V5 surrogate CSV/verification/build evidence and V5 draft README. Computed evidence: 18-row light-settings per-part table; 33-file verification; 57 dowels; zero mirror deviation/insert overlap. README explicitly states no Bambu Studio slice or physical test and details V5.1/V5.2 supersession.
+- GitHub HTML extraction backend failed (search-only); switched to public GitHub API retrieval for issues.
+- Sync: LOCAL.
+
+### 2026-12-05 12:55 UTC, Hermes (slicing validation packet)
+- Retrieved GitHub API issue records #2/#3–#8/#15 and wrote `docs/PHYSICAL_TEST_AND_SLICING_PACKET.md`. The packet has exact canonical paths, revision blockers for #2/#20/#21, required execution inputs, one-row-per-part schema, measurements for T2/dowels/handle/ring/electronics, and evidence-based status rules. It explicitly does not claim Bambu Studio or physical results.
+- Next: verify report structure/paths, inspect diff, commit and push the documentation improvement if remote sync succeeds.
+- Sync: LOCAL (verification pending).
+
+### 2026-12-05 12:56 UTC, Hermes (slicing validation packet)
+- Verified packet structure: 121 lines, 18 exact-path slice rows, required measurements/dependencies/status rules present; `git diff --check` passed. Canonical files exist as pointer-sized LFS entries in this environment, so hydration remains UNKNOWN.
+- Next: create non-production documentation branch, commit and push; verify remote branch/commit.
+- Sync: LOCAL.
+
 ### 2026-11-30 21:40 CET, Claude (Main)
 - Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.
 - Sync: PUSHED (see git log).
