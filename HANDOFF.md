@@ -51,14 +51,14 @@ tags:
 - Superseded 11-30: button LEDs (dropped 11-28), 0.6 mm nozzle / left-arm fallback (deadline passed), part labelling (now V6 R5), lens undersides (cosmetic, as printed).
 
 ## Latest actions (newest first; one short entry each)
+### 2026-12-05 16:50 UTC, Hermes (V6 owner-input gate)
+- **BLOCKED:** canonical seven-input packet recorded in `notes/sessions/2026-12-05_default_v6-owner-input-gate.md`; only explicit owner confirmations remain resolved (thumb R1–R6 requirement; Bowden PTFE dimensions 4 mm OD × 2 mm ID).
+- Missing owner/physical gates are explicitly named: stronger-band listing + one-finger return/curl result; straight/fully-bent post spacing; PTFE material/adhesive; thumb actuation/correct-hand mount; fastener policy; retrofit/reprint scope; left-gauntlet requirement.
+- No CAD edit, fabrication, physical validation, or release claim. Temporary `.hydrated-v6/` remains untracked.
+- Next: owner supplies the seven missing inputs/measurements; Mechanics remains blocked. Sync: LOCAL pending documentation commit.
+
 ### 2026-12-05 16:35 UTC, Hermes (V6 owner-input gate)
-- Owner authorized standard Bowden PTFE 4 mm OD × 2 mm ID, direct repository-CAD inspection, and explicit assumptions for remaining defaults; no physical validation may be claimed. Issues #14 and #22–#28 re-read via GitHub REST.
-- V5 CAD paths are Git LFS pointers in this environment; direct media hydration is required before model-derived spacing. No CAD edited. Session detail: `notes/sessions/2026-12-05_default_v6-owner-input-gate.md`.
-- Next: hydrate representative V5 models, compute straight/bent post spacing, and record provisional engineering defaults separately from owner-confirmed facts. Sync: LOCAL on `v6-owner-input-gate` pending the measurement packet.
- - Hydrated read-only R12/R13 V5 knuckle models plus the original 3MF under untracked `.hydrated-v6/`; original SHA-256 matches the asset map and R_13 matches its LFS OID. No CAD asset edited. Next: parse model geometry and record measurements/assumptions.
- - Parsed 3MF XML: R12/R13 are single meshes; original has 76 build objects but no semantic names for band posts/poses. Existing computed evidence supports correct-hand thumb-key geometry only; physical thumb fit/load remains UNKNOWN. No release or physical claim.
- - **V6 packet recorded:** provisional black NBR candidate `B095Y3G6WV` (9.6 ID × 12 OD × 1.2 cross-section), PTFE 4 OD × 2 ID, and explicit defaults/placeholders are in the session note and Decision Log. Band test, post spacing, thumb physical actuation/mount, and owner policy items remain UNKNOWN/ASSUMED; Mechanics is unblocked only for a representative non-production coupon. Sync: PUSHED `e7faa2c` to `origin/v6-owner-input-gate`; remote ref verified.
- - Cleanup of temporary hydrated inputs was safety-rejected; `.hydrated-v6/` remains untracked only. Repository protocol inspection is recorded in `notes/sessions/2026-12-05_default_v6-gate-protocol.md`; no literal `needs_input` schema exists, so use the session-note section plus concise `BLOCKED` handoff summary unless an external schema is supplied. Documentation-only protocol commit `b712f35` is pushed to `origin/v6-owner-input-gate` and remotely verified.
+- Read-only issue/CAD inspection recorded in the session note; owner authorized Bowden PTFE 4 mm OD × 2 mm ID. Hydrated `.hydrated-v6/` inputs remain untracked; no CAD or physical validation claim. Protocol note: no literal `needs_input` schema exists, so the detailed session packet plus concise BLOCKED handoff is authoritative.
 
 ### 2026-11-30 21:40 CET, Claude (Main)
 - Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.

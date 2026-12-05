@@ -67,10 +67,26 @@ Sync: PUSHED commit `e97e9b3fec644ba5dee4baa762699c129d6d8e2e` to `origin/v6-own
 | Retrofit vs reprint | Engineering default: V6 is a reprint of affected finger/knuckle/thumb parts; no retrofit CAD edits to existing V5. | ASSUMPTION pending owner scope decision. |
 | Left gauntlet | Engineering default: retain left-hand V6 parity in design outputs, but defer printing; right-hand representative coupon first. | ASSUMPTION pending owner requirement. |
 
-This packet unblocks Mechanics for a representative non-production coupon only; it does not clear physical, Bambu, wearability, band-selection, or release gates.
+This packet does not unblock the V6 mechanics gate; it records the unresolved owner inputs and measurement/test requirements without clearing physical, Bambu, wearability, band-selection, or release gates.
+
+## Canonical V6 owner-input packet — final gate record
+
+Only explicit owner confirmations are treated as resolved. Engineering defaults, computed geometry, search-result candidates, and absent physical tests remain unresolved.
+
+| # | Required input | Confirmed answer (if any) | Source | Measurement/test qualification | Status / needs_input |
+|---|---|---|---|---|---|
+| 1 | Selected stronger black band listing/dimensions and one-finger return-versus-curl test | No stronger band selected. Baseline is black silicone rings, 12 × 4 × 0.6 mm, Amazon.de B0H6GG6SYY; provisional candidate B095Y3G6WV is not owner-approved. | `notes/V6_Improvements_Start_Here.md:21`; this session note §Resolved packet | No one-finger test result exists. Required test is 2–3 candidate strengths on one finger, recording return-to-straight and curl effort. | **BLOCKED** — owner must provide the selected stronger black listing and dimensions, plus the one-finger return-versus-curl result. |
+| 2 | Straight and fully-bent post spacing | No trustworthy measured pair. Placeholder 18 mm / 12 mm is engineering-only. | `notes/V6_Improvements_Start_Here.md:30-31`; this session note §Resolved packet | Owner measurement and model comparison are absent; no physical measurement is claimed. | **BLOCKED** — owner must provide post-to-post measurements for one finger straight and fully bent, with units. |
+| 3 | PTFE tube OD/ID/material/adhesive | Owner authorized standard Bowden PTFE **4 mm OD × 2 mm ID**. Material grade and adhesive are not owner-confirmed. | Owner authorization recorded in `HANDOFF.md` and this session note; `notes/V6_Improvements_Start_Here.md:19` | Virgin PTFE and 2-part epoxy on cleaned/abraded exterior are engineering assumptions only; bond/coupon test absent. | **BLOCKED** — owner must confirm the tube material/grade and adhesive choice (or explicitly authorize the recorded assumptions). |
+| 4 | Thumb actuation and correct-hand mount confirmation | Owner confirmed thumb has the same issues as the fingers; R1–R6 apply. Correct-hand V5.1 tapered-square pocket is computed geometry only. | `notes/V6_Improvements_Start_Here.md:20`; `HANDOFF.md:55-60` | Thumb actuation, physical correct-hand fit, and load confirmation were not performed. | **BLOCKED** — owner must provide thumb actuation and correct-hand mount/load confirmation from a physical check. |
+| 5 | Snaps versus M2 screws/magnets policy | No owner policy confirmed. Snaps-first / M2 fallback / no magnets is an engineering default only. | `notes/V6_Improvements_Start_Here.md:15-17,25`; this session note §Resolved packet | No snap retention or load test exists. | **BLOCKED** — owner must state whether snaps are mandatory and whether M2 screws and/or magnets are allowed where snaps are weak. |
+| 6 | Retrofit versus reprint scope | No owner scope decision. Affected-parts V6 reprint with no retrofit CAD edit is an engineering default only. | `notes/V6_Improvements_Start_Here.md:28`; this session note §Resolved packet | No retrofit fit or reprint validation performed; no CAD was edited. | **BLOCKED** — owner must choose retrofit-existing-parts-where-possible or affected-parts V6 reprint scope. |
+| 7 | Whether the left gauntlet remains required | No current requirement confirmed; left arm was skipped at the event. | `HANDOFF.md:32,49-51`; `notes/V6_Improvements_Start_Here.md:28` | No left-gauntlet V6 design or print decision made. | **BLOCKED** — owner must state whether the left gauntlet remains required for V6 (yes/no/defer). |
+
+**Final gate status: BLOCKED pending owner inputs and measurements.** No item above is represented as physically validated; no CAD was edited and no fabrication was performed.
 
 ## Synchronization
 
-- Committed documentation-only packet as `e7faa2cab7ca18ed7ae82e01ca456034cead0aef` on non-production branch `v6-owner-input-gate`.
-- Pushed and verified `origin/v6-owner-input-gate` resolves to the same commit. Temporary `.hydrated-v6/` inputs remain untracked and are not part of the commit.
-- Cleanup attempt: recursive removal of temporary `.hydrated-v6/` was rejected by the execution safety gate; the files remain untracked and were not committed. This does not affect the verified remote branch.
+- Documentation-only packet update is on non-production branch `v6-owner-input-gate`.
+- Temporary `.hydrated-v6/` inputs remain untracked and are not part of the commit.
+- Cleanup attempt: recursive removal of temporary `.hydrated-v6/` was rejected by the execution safety gate; the files remain untracked and were not committed.
