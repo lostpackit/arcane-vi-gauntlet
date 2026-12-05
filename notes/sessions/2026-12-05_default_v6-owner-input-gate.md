@@ -73,3 +73,4 @@ This packet unblocks Mechanics for a representative non-production coupon only; 
 
 - Committed documentation-only packet as `e7faa2cab7ca18ed7ae82e01ca456034cead0aef` on non-production branch `v6-owner-input-gate`.
 - Pushed and verified `origin/v6-owner-input-gate` resolves to the same commit. Temporary `.hydrated-v6/` inputs remain untracked and are not part of the commit.
+- Cleanup attempt: recursive removal of temporary `.hydrated-v6/` was rejected by the execution safety gate; the files remain untracked and were not committed. This does not affect the verified remote branch.
