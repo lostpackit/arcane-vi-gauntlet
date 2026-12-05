@@ -2,9 +2,9 @@
 type: agent-handoff
 project: arcane-vi-gauntlet
 status: active
-updated_date: 2026-11-30
-last_agent: Claude (Main)
-sync_state: pushed
+updated_date: 2026-12-05
+last_agent: Hermes default
+sync_state: local (audit in progress)
 tags:
   - handoff
   - agents
@@ -51,6 +51,30 @@ tags:
 - Superseded 11-30: button LEDs (dropped 11-28), 0.6 mm nozzle / left-arm fallback (deadline passed), part labelling (now V6 R5), lens undersides (cosmetic, as printed).
 
 ## Latest actions (newest first; one short entry each)
+### 2026-12-05 13:04 UTC, Hermes default
+- `git diff --check` passed; only intended report, session note, and handoff files are present on `audit/v5-canonical-assets-2026-12-05`. Acceptance sections and explicit BLOCKED entries verified.
+- Sync: LOCAL (ready to commit/push audit branch).
+
+### 2026-12-05 13:02 UTC, Hermes default
+- Wrote `docs/V5_CANONICAL_ASSET_SYNC_AUDIT_2026-12-05.md` on the non-production audit branch. It lists missing packages/files and targets, active/superseded counts, manifest/LFS commands, object-name verification, and explicit BLOCKED states; no CAD payload was changed.
+- Sync: LOCAL (uncommitted; nested manifest command correction pending).
+
+### 2026-12-05 12:57 UTC, Hermes default
+- Created non-production branch `audit/v5-canonical-assets-2026-12-05` from clean `main` for the report. No production paths or assets changed.
+- Files: none yet. Sync: LOCAL (branch not pushed).
+
+### 2026-12-05 12:55 UTC, Hermes default
+- Read V5/V5.1/V5.2/V5.4/V5.5/L_INSERTS manifests and queried GitHub issues #2/#20/#21. All three issues are OPEN; owner ZIPs are not in the clone. Representative LFS OID matches its manifest hash, but payload is not hydrated.
+- Files: `notes/sessions/2026-12-05_default_v5-canonical-assets.md`. Sync: LOCAL (audit in progress).
+
+### 2026-12-05 12:52 UTC, Hermes default
+- Enumerated V5/V5.1/superseded paths and manifests for issues #2/#20/#21. Only historical V3 ZIP is tracked; owner-requested packages are absent. Active V5.1 has 13 right + 13 left shells; superseded has 5 + 5 shell files. CAD paths are LFS-managed; CLI unavailable, so hydration remains unverified.
+- Files: `notes/sessions/2026-12-05_default_v5-canonical-assets.md`. Sync: LOCAL (audit in progress).
+
+### 2026-12-05 12:50 UTC, Hermes default
+- Started audit for V5 canonical asset synchronization covering issues #2, #20, and #21. Clone is clean at `73c6a7d`; required docs read. Git LFS CLI is unavailable, so pointer/manifest evidence must be inspected without claiming hydrated objects. Owner-upload packages remain unproven and are BLOCKED until supplied.
+- Files: `notes/sessions/2026-12-05_default_v5-canonical-assets.md`. Sync: LOCAL (audit in progress).
+
 ### 2026-11-30 21:40 CET, Claude (Main)
 - Owner may move Main to Hermes: wrote **`notes/Main_Handover_2026-11-30.md`** (ownership, status, next owner actions, how the owner works, lessons), refreshed HANDOFF topic table + pending decisions (stale items superseded), Conversation_Starters Main row/prompt for the V6 phase, Hub link. Claude project memory updated.
 - Sync: PUSHED (see git log).
